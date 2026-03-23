@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+qdrant-client
+supabase
+unstructured[all-docs]
+python-magic-bin; sys_platform == 'win32'
+python-dotenv
+httpx
+nemoguardrails
+sentence-transformers
